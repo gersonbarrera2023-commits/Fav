@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Penguin Website</title>
+    
+    <style>
+        body {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f9f9f9;
+            transition: background-color 0.5s ease;
+        }
+
+        h1 {
+            color: #333;
+            text-align: center;
+            font-size: 3rem;
+            transition: color 0.5s ease;
+        }
+
+        #penguinPic {
+            display: none; /* Hidden until the button is clicked */
+            margin-top: 20px;
+            width: 300px; /* You can adjust the size here */
+            height: auto;
+            border-radius: 15px;
+        }
+
+        button {
+            margin-top: 20px;
+            padding: 10px 25px;
+            font-size: 1.2rem;
+            cursor: pointer;
+            background-color: #333;
+            color: white;
+            border: none;
+            border-radius: 50px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1 id="targetText">My favorite animal is</h1>
+
+    <!-- Updated to use your specific filename -->
+    <img id="penguinPic" src="Pinguin.jpg" alt="My favorite penguin">
+    
+    <button onclick="revealFavorite()">Click to reveal!</button>
+
+    <script>
+        function revealFavorite() {
+            const heading = document.getElementById('targetText');
+            const penguinImage = document.getElementById('penguinPic');
+
+            // Change text and color
+            heading.innerText = "Penguin";
+            heading.style.color = "#2980b9";
+            
+            // Change background
+            document.body.style.backgroundColor = "#e1f5fe";
+
+            // Show your pinguin.webp image
+            penguinImage.style.display = "block"; 
+        }
+    </script>
+
+</body>
+</html>
+
+
